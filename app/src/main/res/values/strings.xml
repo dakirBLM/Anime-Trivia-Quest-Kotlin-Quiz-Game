@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Trivia Quiz</string>
+    <string name="next_question">Next Question</string>
+    <string name="play_again">Play Again</string>
+    <string name="retry">Retry</string>
+    <string name="score">Score: %d</string>
+    <string name="final_score">Your score: %d/%d</string>
+    <string name="high_score">High score: %d</string>
+    <string name="question_progress">Question %d/%d</string>
+</resources>
